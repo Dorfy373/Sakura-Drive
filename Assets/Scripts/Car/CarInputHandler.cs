@@ -9,7 +9,7 @@ public class CarInputHandler : MonoBehaviour
     public float ReverseInput => _inputActions.Car.Reverse.ReadValue<float>();
     public bool BrakeInput => _inputActions.Car.Brake.IsPressed();
     public bool HandbrakeInput => _inputActions.Car.Handbrake.IsPressed();
-    public bool TurboInput => _inputActions.Car.Turbo.IsPressed();
+    public bool NitroInput => _inputActions.Car.Nitro.IsPressed();
 
     private void Awake()
     {
