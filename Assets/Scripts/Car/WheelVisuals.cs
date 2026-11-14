@@ -94,35 +94,23 @@ public class WheelVisuals : MonoBehaviour
         }
     }
 
-    private void CaptureInitialPose(
-    WheelVisual wheel,
-    WheelData data,
-    Transform visual,
-    out WheelPoseData poseData)
+    private void CaptureInitialPose(WheelVisual wheel, WheelData data, Transform visual, out WheelPoseData poseData)
     {
         poseData = null;
 
         if (visual == null) return;
 
-        wheel.wheelCollider.GetWorldPose(
-            out Vector3 wheelPosition,
-            out Quaternion wheelRotation
-        );
+        wheel.wheelCollider.GetWorldPose(out Vector3 wheelPosition, out Quaternion wheelRotation);
 
-        Quaternion initialSteeringRotation =
-            GetSteeringRotation(wheel);
+        Quaternion initialSteeringRotation = GetSteeringRotation(wheel);
 
         poseData = new WheelPoseData
         {
             visual = visual,
 
-            positionOffset =
-                Quaternion.Inverse(initialSteeringRotation) *
-                (visual.position - wheelPosition),
+            positionOffset = Quaternion.Inverse(initialSteeringRotation) * (visual.position - wheelPosition),
 
-            rotationOffset =
-                Quaternion.Inverse(initialSteeringRotation) *
-                visual.rotation,
+            rotationOffset = Quaternion.Inverse(initialSteeringRotation) * visual.rotation,
 
             initialLocalRotation = visual.localRotation
         };

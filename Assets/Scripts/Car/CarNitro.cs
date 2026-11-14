@@ -14,21 +14,15 @@ public class CarNitro : MonoBehaviour
 
     [Header("References")]
     [SerializeField] private CarInputHandler _inputHandler;
+    [SerializeField] private GameObject _nitroVfxRoot;
 
     private Rigidbody _rigidbody;
-
     private float _currentNitro;
 
     public float CurrentNitro => _currentNitro;
-    public float NitroPercent => _nitroCapacity > 0f
-        ? _currentNitro / _nitroCapacity
-        : 0f;
-
+    public float NitroPercent => _nitroCapacity > 0f ? _currentNitro / _nitroCapacity : 0f;
     public bool IsActive { get; private set; }
-
-    public float PowerMultiplier => IsActive
-        ? _nitroPowerMultiplier
-        : 1f;
+    public float PowerMultiplier => IsActive ? _nitroPowerMultiplier : 1f;
 
     private void Awake()
     {
@@ -37,12 +31,18 @@ public class CarNitro : MonoBehaviour
 
         if (_inputHandler == null)
         {
-            Debug.LogError(
-                "CarNitro: Assign CarInputHandler.",
-                this
-            );
-
+            Debug.LogError("CarNitro: Assign CarInputHandler.", this);
             enabled = false;
+            return;
+        }
+
+        if (_nitroVfxRoot == null)
+        {
+            Debug.LogError("CarNitro: Assign Nitro VFX Root.", this);
+        }
+        else
+        {
+            _nitroVfxRoot.SetActive(false);
         }
     }
 
@@ -54,16 +54,9 @@ public class CarNitro : MonoBehaviour
     private void HandleNitro()
     {
         float speed = _rigidbody.linearVelocity.magnitude * 3.6f;
+        bool canActivate = _inputHandler.NitroInput && _inputHandler.GasInput > 0f && speed >= _minimumActivationSpeed && _currentNitro > 0f;
 
-        bool canActivate =
-            _inputHandler.NitroInput &&
-            _inputHandler.GasInput > 0f &&
-            speed >= _minimumActivationSpeed &&
-            _currentNitro > 0f;
-
-        IsActive = canActivate;
-
-        if (IsActive)
+        if (canActivate)
         {
             _currentNitro -= _nitroConsumption * Time.fixedDeltaTime;
         }
@@ -72,15 +65,29 @@ public class CarNitro : MonoBehaviour
             _currentNitro += _nitroRecharge * Time.fixedDeltaTime;
         }
 
-        _currentNitro = Mathf.Clamp(
-            _currentNitro,
-            0f,
-            _nitroCapacity
-        );
+        _currentNitro = Mathf.Clamp(_currentNitro, 0f, _nitroCapacity);
+        SetNitroActive(canActivate && _currentNitro > 0f);
+    }
 
-        if (_currentNitro <= 0f)
+    private void SetNitroActive(bool active)
+    {
+        if (IsActive == active) return;
+
+        IsActive = active;
+
+        if (_nitroVfxRoot != null)
         {
-            IsActive = false;
+            _nitroVfxRoot.SetActive(IsActive);
+        }
+    }
+
+    private void OnDisable()
+    {
+        IsActive = false;
+
+        if (_nitroVfxRoot != null)
+        {
+            _nitroVfxRoot.SetActive(false);
         }
     }
 }
