@@ -25,13 +25,10 @@ public class CarCameraEffects : MonoBehaviour
     private CarCameraState _state;
     private float _driftAngleVelocity, _driftFactorVelocity, _nitroFactorVelocity;
 
-    // The slide angle in degrees, smoothed (no steps and jumps).
     public float SmoothedDriftAngle { get; private set; }
 
-    // 0 = no drift, 1 = full drift.
     public float DriftFactor { get; private set; }
 
-    // 0 = nitro off, 1 = nitro fully on.
     public float NitroFactor { get; private set; }
 
     public void Initialize(CarCameraState state)
@@ -41,8 +38,6 @@ public class CarCameraEffects : MonoBehaviour
 
     public void Tick()
     {
-        // The raw slide angle comes from the physics step (only 50 times per second)
-        // and jumps to 0 when the car is slow or reversing. Smoothing it removes these steps and jumps.
         SmoothedDriftAngle = Mathf.SmoothDamp(SmoothedDriftAngle, _state.DriftAngle, ref _driftAngleVelocity, _driftAngleSmoothTime);
 
         float driftTarget = Mathf.InverseLerp(_driftAngleStart, _driftAngleFull, Mathf.Abs(SmoothedDriftAngle));

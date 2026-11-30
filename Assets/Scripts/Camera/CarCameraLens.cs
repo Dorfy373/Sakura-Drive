@@ -1,8 +1,5 @@
 using UnityEngine;
 
-// Calculates the camera distance, field of view (FOV) and side tilt (Dutch).
-// They depend on speed, drift and nitro.
-// It does not change the camera by itself. CarCameraFollow reads Distance, Fov and Tilt and applies them.
 [DisallowMultipleComponent]
 public class CarCameraLens : MonoBehaviour
 {
@@ -63,13 +60,10 @@ public class CarCameraLens : MonoBehaviour
 
     private float _distanceVelocity, _fovVelocity, _tiltVelocity;
 
-    // Camera distance behind the car in meters (before zoom).
     public float Distance { get; private set; }
 
-    // Field of view in degrees.
     public float Fov { get; private set; }
 
-    // Side tilt (Dutch) in degrees.
     public float Tilt { get; private set; }
 
     public void Initialize(CarCameraState state)
@@ -84,13 +78,11 @@ public class CarCameraLens : MonoBehaviour
             return;
         }
 
-        // Start with the values for a standing car, so there is no jump in the first frame.
         Distance = _distanceBySpeed.Evaluate(0f);
         Fov = _fovBySpeed.Evaluate(0f);
         Tilt = 0f;
     }
 
-    // driftFactor and nitroFactor are 0..1. isLooking = right mouse button is held (no tilt then).
     public void Tick(float driftFactor, float nitroFactor, bool isLooking)
     {
         float speed = _state.Speed;
@@ -106,7 +98,6 @@ public class CarCameraLens : MonoBehaviour
         Distance = Mathf.SmoothDamp(Distance, targetDistance, ref _distanceVelocity, _lensSmoothTime);
         Fov = Mathf.SmoothDamp(Fov, targetFov, ref _fovVelocity, _lensSmoothTime);
 
-        // Tilt depends on how fast the car body rotates, not on the steering wheel.
         float tiltTarget = 0f;
 
         if (!isLooking)

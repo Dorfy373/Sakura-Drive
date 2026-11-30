@@ -1666,7 +1666,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 32d91a1d9a64f8c44af6738e9335a2ae, type: 2}
+  - {fileID: 2100000, guid: 9661f8fa4084c8340b4d979a271a2b88, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1708,7 +1708,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: -1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 50, y: 1, z: 1000}
+  m_LocalScale: {x: 500, y: 1, z: 500}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1792,15 +1792,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1356207375083361150, guid: 7aa14cc8e15de5748a83e07f3a29371f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.31
+      value: 19
       objectReference: {fileID: 0}
     - target: {fileID: 1356207375083361150, guid: 7aa14cc8e15de5748a83e07f3a29371f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.76
+      value: 74.8
       objectReference: {fileID: 0}
     - target: {fileID: 1356207375083361150, guid: 7aa14cc8e15de5748a83e07f3a29371f, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1
+      value: -38
       objectReference: {fileID: 0}
     - target: {fileID: 1356207375083361150, guid: 7aa14cc8e15de5748a83e07f3a29371f, type: 3}
       propertyPath: m_LocalRotation.w
