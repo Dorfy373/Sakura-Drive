@@ -41,6 +41,11 @@ https://github.com/user-attachments/assets/a0b2978d-bf91-4a0d-b1d0-4c4790da7bfe
 
 Sakura Drive is about driving the car and keeping it under control.
 
+<img width="480" height="270" alt="SakuraDrive-Drift" src="https://github.com/user-attachments/assets/a214418e-80b4-4de1-85f9-7ceda9b13a5a" />
+<img width="480" height="270" alt="SakuraDrive-Nitro" src="https://github.com/user-attachments/assets/17a3947c-0ddd-4c30-bbb7-8935902a3692" />
+<img width="480" height="270" alt="SakuraDrive-Showcase" src="https://github.com/user-attachments/assets/d53c13bf-5071-4a1e-a17d-8738a2b17ba4" />
+
+
 | | Mechanic | Description |
 |:-:|---|---|
 | 🏁 | **Driving** | Accelerate, reverse and steer with the keyboard |
