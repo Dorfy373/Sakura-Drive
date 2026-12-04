@@ -1,77 +1,152 @@
-# Sakura Drive
+<div align="center">
 
-**A stylized arcade driving game made with Unity 6 HDRP and C#.**
+# 🌸 Sakura Drive 🏎️
 
-Sakura Drive is a personal game development project focused on arcade-style driving, vehicle handling, drifting and nitro mechanics.
+**A stylized arcade driving game made with Unity 6 HDRP and C#**
 
-The game features a Nissan Silvia S15 with a custom sakura-inspired design.
+![Unity](https://img.shields.io/badge/Unity-6000.3.9f1-000000?style=for-the-badge&logo=unity&logoColor=white)
+![HDRP](https://img.shields.io/badge/Render-HDRP-ff69b4?style=for-the-badge)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Prototype%20v0.1.0-pink?style=for-the-badge)
 
-## Screenshots
+*Arcade handling · Drifting · Nitro · Nissan Silvia S15 in a custom sakura livery*
 
-### Car
+</div>
 
-![Front view](Screenshots/car-front.png)
+---
 
-![Rear view](Screenshots/car-rear.png)
+## 📸 Screenshots
 
-### Gameplay
+<table>
+  <tr>
+    <td align="center"><img src="Screenshots/car-front.png" alt="Front view"><br><b>🚗 Front view</b></td>
+    <td align="center"><img src="Screenshots/car-rear.png" alt="Rear view"><br><b>🚙 Rear view</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="Screenshots/nitro.png" alt="Nitro"><br><b>🔥 Nitro boost</b></td>
+    <td align="center"><img src="Screenshots/drifting.png" alt="Drifting"><br><b>💨 Drifting</b></td>
+  </tr>
+</table>
 
-![Nitro](Screenshots/nitro.png)
+---
 
-![Drifting](Screenshots/drifting.png)
+## 🎮 Gameplay
 
-## Gameplay
+Sakura Drive is about driving the car and keeping it under control.
 
-The main focus of Sakura Drive is driving and controlling the car.
+| | Mechanic | Description |
+|:-:|---|---|
+| 🏁 | **Driving** | Accelerate, reverse and steer with the keyboard |
+| 🔥 | **Nitro** | A short boost of power and speed. The supply is limited and recharges over time |
+| 🛑 | **Braking** | Slow the car down |
+| 💨 | **Handbrake** | Start and control drifts |
 
-- **Driving:** Accelerate, reverse and steer using the keyboard.
-- **Nitro:** Temporarily increases the car's power and speed. Nitro has a limited supply, so it cannot be used forever.
-- **Braking:** Slow down using the brake.
-- **Handbrake:** Helps initiate and control drifts.
-
-## Controls
+## ⌨️ Controls
 
 | Key | Action |
-|---|---|
-| W / Up Arrow | Accelerate |
-| S / Down Arrow | Reverse |
-| A / Left Arrow | Steer Left |
-| D / Right Arrow | Steer Right |
-| Left Shift | Nitro Boost |
-| Left Ctrl | Brake |
-| Space | Handbrake |
+|:-:|---|
+| `W` / `↑` | ⬆️ Accelerate |
+| `S` / `↓` | ⬇️ Reverse |
+| `A` / `←` | ⬅️ Steer left |
+| `D` / `→` | ➡️ Steer right |
+| `Left Shift` | 🔥 Nitro boost |
+| `Left Ctrl` | 🛑 Brake |
+| `Space` | 💨 Handbrake |
 
-## Features
+---
 
-- Custom vehicle physics using Unity Wheel Colliders
-- Acceleration, reverse and braking
-- Vehicle suspension and stability
-- Handbrake and drifting mechanics
-- Tire marks
-- Drift smoke effects
-- Limited nitro boost system
-- Nitro exhaust visual effects
-- Custom vehicle camera
+## ✨ Features
 
-## Technologies
+- ⚙️ Custom vehicle physics using Unity Wheel Colliders
+- 🏎️ Acceleration, reverse and braking
+- 🛞 Suspension and stability
+- 💨 Handbrake and drifting mechanics
+- 〰️ Tire marks
+- 🌫️ Drift smoke effects
+- 🔥 Limited nitro with exhaust visual effects
+- 🎥 Custom vehicle camera
 
-- **Engine:** Unity 6
-- **Rendering Pipeline:** HDRP
-- **Programming Language:** C#
-- **Vehicle Physics:** Unity Wheel Colliders
-- **3D Modeling:** Blender
-- **Version Control:** Git and GitHub
+---
 
-## Project Status
+## 📥 Download and Play
 
-**Technical Prototype — v0.1.0**
+<div align="center">
 
-The core vehicle systems and car-related visual effects are implemented.
+[![Download](https://img.shields.io/badge/Download-Sakura%20Drive%20v0.1.0%20for%20Windows-ff69b4?style=for-the-badge)](https://github.com/Dorfy373/Sakura-Drive/releases/latest)
 
-The environment, track, user interface and additional gameplay features are planned for future development.
+</div>
 
-## Author
+> [!IMPORTANT]
+> Do **not** use the green **`<> Code → Download ZIP`** button. That downloads the source code, not the game.
+> The playable game is in **Releases**.
+
+### 1️⃣ Download
+
+1. Click the pink **Download** button above, or open **Releases** on the right side of this page.
+2. Under **Assets**, click **`SakuraDrive-v0.1.0-Windows.zip`**.
+
+### 2️⃣ Unpack
+
+1. Find the ZIP in your **Downloads** folder.
+2. Right-click it → **Extract All...** → **Extract**.
+
+> [!WARNING]
+> Don't run the game straight from inside the ZIP. Extract it first, or it won't start.
+
+### 3️⃣ Play
+
+1. Open the extracted folder.
+2. Double-click **`Sakura Drive.exe`** 🏁
+
+> [!TIP]
+> If Windows shows **"Windows protected your PC"**, click **More info → Run anyway**.
+> This appears because the game is from an indie developer and isn't signed.
+
+### 💻 System requirements
+
+| | Minimum |
+|:-:|---|
+| 🪟 | Windows 10 / 11 (64-bit) |
+| 🎮 | Dedicated graphics card with DirectX 12 support (HDRP is demanding) |
+| 💾 | About 1 GB of free disk space |
+
+---
+
+## 🛠️ Technologies
+
+| | Tool |
+|:-:|---|
+| 🎮 | **Engine:** Unity 6 |
+| 🌈 | **Rendering:** HDRP |
+| 💻 | **Language:** C# |
+| ⚙️ | **Vehicle physics:** Unity Wheel Colliders |
+| 🧊 | **3D modeling:** Blender |
+| 🌿 | **Version control:** Git and GitHub |
+
+---
+
+## 🚧 Project Status
+
+**🧪 Technical Prototype: v0.1.0**
+
+- ✅ Core vehicle systems
+- ✅ Car visual effects (smoke, tire marks, nitro)
+- 🔜 Environment and track
+- 🔜 User interface
+- 🔜 More gameplay features
+
+---
+
+<div align="center">
+
+## 👤 Author
 
 **Dorfy373**
 
-[GitHub Profile](https://github.com/Dorfy373)
+[![GitHub](https://img.shields.io/badge/GitHub-Dorfy373-181717?style=for-the-badge&logo=github)](https://github.com/Dorfy373)
+
+⭐ If you like the project, leave a star! ⭐
+
+</div>
+
