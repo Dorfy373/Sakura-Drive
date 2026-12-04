@@ -84,7 +84,7 @@ Sakura Drive is about driving the car and keeping it under control.
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/Download-Sakura%20Drive%20v0.1.0%20for%20Windows-ff69b4?style=for-the-badge)](https://github.com/Dorfy373/Sakura-Drive/releases/latest)
+[![Download](https://img.shields.io/badge/Download-Sakura%20Drive%20v0.1.0%20for%20Windows-ff69b4?style=for-the-badge)](https://github.com/DorfySama/Sakura-Drive/releases/latest)
 
 </div>
 
@@ -153,11 +153,10 @@ Sakura Drive is about driving the car and keeping it under control.
 
 ## 👤 Author
 
-**Dorfy373**
+**DorfySama**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Dorfy373-181717?style=for-the-badge&logo=github)](https://github.com/Dorfy373)
+[![GitHub](https://img.shields.io/badge/GitHub-DorfySama-181717?style=for-the-badge&logo=github)](https://github.com/DorfySama)
 
 ⭐ If you like the project, leave a star! ⭐
 
 </div>
-
